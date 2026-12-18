@@ -802,7 +802,9 @@ function App() {
               {shopOpen ? '● Open' : '● Closed'}
             </h2>
             <span className="status-text">
-              Currently accepting tokens
+              {shopOpen
+                ? 'Currently accepting tokens'
+                : 'Not accepting tokens right now'}
             </span>
           </div>
 
